@@ -4,7 +4,7 @@
 <head>
   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
   <meta name="author" content="Giovanni Luis Rodríguez" />
-  <title>Práctica 02 - Formulario de datos del alumno</title>
+  <title>Práctica 02 - Información sobre el producto</title>
 </head>
 <body>
 
@@ -17,24 +17,23 @@
 
       <p>
         <label for="nombre">Nombre</label>
-        <br>
+        <br />
         <input type="text" id="nombre" name="nombre" size="30" maxlength="50" />
       </p>
 
       <p>
-        <label for="Descripción">Descripción</label>
-        <br>
-        <textarea id="Descripción" name="Descripción" cols="30" rows="5"></textarea>
+        <label for="descripcion">Descripción</label>
+        <br />
+        <textarea id="descripcion" name="descripcion" cols="30" rows="5"></textarea>
       </p>
 
       <p>
-        <label for="direccion">Foto</label>
-        <input type="text" id="Foto" name="Foto" size="10" maxlength="12" />
-        <input type="file" id="Foto" name="Foto" />
+        <label for="foto">Foto</label>
+        <input type="file" id="foto" name="foto" />
       </p>
 
       <p>
-        <input type="checkbox" id="visitas" name="visitas" size="30" maxlength="100" />
+        <input type="checkbox" id="visitas" name="visitas" value="si" />
         <label for="visitas">Añadir contador de visitas</label>
       </p>
     </fieldset>
@@ -43,32 +42,31 @@
       <legend>Datos económicos</legend>
 
       <p>
-        <label for="Precio">Precio</label>
-        <input type="text" id="Precio" name="Precio" size="5" maxlength="5" />€
+        <label for="precio">Precio</label>
+        <input type="text" id="precio" name="precio" size="5" maxlength="5" /> €
        
-        <label for="Impuestos">Impuestos</label>
-        <select id="Impuestos" name="Impuestos">
-          <option value="4%" selected="selected">4%</option>
-          <option value="7%">7%</option>
-          <option value="16%">16%</option>
-          <option value="25%">25%</option>
+        <label for="impuestos">Impuestos</label>
+        <select id="impuestos" name="impuestos">
+          <option value="4" selected="selected">4%</option>
+          <option value="7">7%</option>
+          <option value="16">16%</option>
+          <option value="25">25%</option>
         </select>
       </p>
 
       <p>
-        <label for="Promoción">Promoción</label>
-        <br>
+        Promoción
+        <br />
+        <input type="radio" id="ninguno" name="promocion" value="ninguno" checked="checked" />
+        <label for="ninguno">Ninguno</label>
+        <br />
 
-        <input type="radio" id="Promoción" name="Promoción" />
-        <label for="Ninguno">Ninguno</label>
-        <br>
+        <input type="radio" id="transporte" name="promocion" value="transporte" />
+        <label for="transporte">Transporte gratuito</label>
+        <br />
 
-        <input type="radio" id="Transporte" name="Transporte" />
-        <label for="Transporte">Transporte gratuito</label>
-        <br>
-
-        <input type="radio" id="Descuento" name="Descuento" />
-        <label for="Descuento">Descuento 5%</label>
+        <input type="radio" id="descuento" name="promocion" value="descuento" />
+        <label for="descuento">Descuento 5%</label>
       </p>
     </fieldset>
 
