@@ -1,0 +1,86 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+  "http://w3.org">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="es" lang="es">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+  <meta name="author" content="Giovanni Luis Rodríguez" />
+  <title>Práctica 02 - Formulario de datos del alumno</title>
+</head>
+<body>
+
+  <h1>Formulario de datos del alumno</h1>
+
+  <form action="procesar.php" method="post">
+
+    <fieldset>
+      <legend>Datos personales</legend>
+
+      <p>
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" size="30" maxlength="50" />
+      </p>
+
+      <p>
+        <label for="apellidos">Apellidos:</label>
+        <input type="text" id="apellidos" name="apellidos" size="30" maxlength="80" />
+      </p>
+
+      <p>
+        <label for="direccion">Dirección:</label>
+        <input type="text" id="direccion" name="direccion" size="30" maxlength="100" />
+      </p>
+
+      <p>
+        <label for="cp">Código postal:</label>
+        <input type="text" id="cp" name="cp" size="5" maxlength="5" />
+      </p>
+
+      <p>
+        <label for="isla">Isla:</label>
+        <select id="isla" name="isla">
+          <option value="" selected="selected">-- Seleccione una isla --</option>
+          <option value="tenerife">Tenerife</option>
+          <option value="grancanaria">Gran Canaria</option>
+          <option value="lanzarote">Lanzarote</option>
+          <option value="fuerteventura">Fuerteventura</option>
+          <option value="lapalma">La Palma</option>
+          <option value="lagomera">La Gomera</option>
+          <option value="elhierro">El Hierro</option>
+          <option value="lagraciosa">La Graciosa</option>
+        </select>
+      </p>
+    </fieldset>
+
+    <fieldset>
+      <legend>Datos de contacto</legend>
+
+      <p>
+        <label for="telefono">Teléfono:</label>
+        <input type="text" id="telefono" name="telefono" size="15" maxlength="9" />
+      </p>
+
+      <p>
+        <label for="movil">Móvil:</label>
+        <input type="text" id="movil" name="movil" size="15" maxlength="9" />
+      </p>
+
+      <p>
+        <label for="fax">Fax:</label>
+        <input type="text" id="fax" name="fax" size="15" maxlength="9" />
+      </p>
+
+      <p>
+        <label for="email">Email:</label>
+        <input type="text" id="email" name="email" size="30" maxlength="100" />
+      </p>
+    </fieldset>
+
+    <p>
+      <input type="submit" value="Enviar" />
+      <input type="reset" value="Borrar" />
+    </p>
+
+  </form>
+
+</body>
+</html>
