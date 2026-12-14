@@ -1,10 +1,38 @@
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
   "http://w3.org">
-<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="es" lang="es">
+<html xmlns="http://w3.org" xml:lang="es" lang="es">
 <head>
   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
   <meta name="author" content="Giovanni Luis Rodríguez" />
-  <title>Práctica 02 - Información sobre el producto</title>
+  <title>Información sobre el producto</title>
+
+  <style type="text/css">
+    /* 1) Textos "Nombre" y "Descripción" en color verde */
+    label[for="nombre"],
+    label[for="descripcion"] {
+      color: green;
+    }
+
+    /* 2) Input de nombre y textarea de descripción con fondo gris claro y letra azul */
+    #nombre,
+    #descripcion {
+      background-color: lightgray;
+      color: blue;
+    }
+
+    /* 3) Input para el precio con fondo rojo y letra Arial 16 negrita */
+    #precio {
+      background-color: red;
+      font-family: Arial, sans-serif;
+      font-size: 16px;
+      font-weight: bold;
+    }
+
+    /* 4) Texto "Descuento 5%" con borde verde discontinuo de 5 píxeles */
+    label[for="descuento"] {
+      border: 5px dashed green;
+    }
+  </style>
 </head>
 <body>
 
