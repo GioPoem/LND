@@ -1,0 +1,36 @@
+/* PRÁCTICA 03: Todas las etiquetas <label> en color azul y subrayado */
+label {
+  color: blue;
+  text-decoration: underline;
+}
+
+/* 1) Textos "Nombre" y "Descripción" en color verde */
+label[for="nombre"],
+label[for="descripcion"] {
+  color: green;
+}
+
+/* 2) Input de nombre y textarea de descripción con fondo gris claro y letra azul */
+#nombre,
+#descripcion {
+  background-color: lightgray;
+  color: blue;
+}
+
+/* 3) Input para el precio con fondo rojo y letra Arial 16 negrita */
+#precio {
+  background-color: red;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+/* 4) Texto "Descuento 5%" con borde verde discontinuo de 5 píxeles */
+label[for="descuento"] {
+  border: 5px dashed green;
+}
+
+/* PRÁCTICA 02: Todas las etiquetas <legend> en color violeta */
+legend {
+  color: violet;
+}
