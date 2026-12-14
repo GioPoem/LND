@@ -1,0 +1,20 @@
+
+1) table p {text-align: justify;}
+
+• Qué hace: Justifica el texto de los párrafos (haciendo que las líneas midan lo mismo a izquierda y derecha).
+• Cómo funciona: Usa un selector descendente. Afecta únicamente a las etiquetas <p> que se encuentran en el interior de una tabla (<table>).
+
+2) table p a {word-spacing: 10px;}
+
+• Qué hace: Añade un espacio extra de 10 píxeles entre las palabras de los enlaces.
+• Cómo funciona: Usa un selector descendente anidado. Afecta únicamente a las etiquetas de enlace (<a>) que están dentro de un párrafo (<p>), y que a su vez este párrafo esté dentro de una tabla (<table>).
+
+3) table, p, a {background-image: url(gato.gif);} (Nota: Falta el método url() en el enunciado, pero esa es su función)
+
+• Qué hace: Coloca la imagen animada o estática "gato.gif" como fondo de tres elementos independientes.
+• Cómo funciona: Usa un selector de grupo (separado por comas). Aplica el mismo estilo simultáneamente a todas las tablas (<table>), a todos los párrafos (<p>) y a todos los enlaces (<a>) de la página, sin importar dónde estén colocados.
+
+4) p * a {border-top: solid 2px green;}
+
+• Qué hace: Dibuja una línea sólida verde de 2 píxeles de grosor en la parte superior de ciertos enlaces.
+• Cómo funciona: Combina un selector descendente con el selector universal (*). Afecta a cualquier enlace (<a>) que esté dentro de cualquier otro elemento intermedio, siempre y cuando ese elemento intermedio esté a su vez dentro de un párrafo (<p>) (por ejemplo, un enlace dentro de un <span>, un <strong> o un <em> que pertenezca a un párrafo).
